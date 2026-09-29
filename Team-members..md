@@ -1,4 +1,4 @@
-Welcome to the SIGMUI_ADSO3231252_GROUP004 wiki!
+Welcome to the Escape_RoomLV1 wiki!
 
 Here we are, the members of Group Escape Room LVL5 , from the ADSO3231252 technology program. You can also see the roles and some information about the group members.
 
