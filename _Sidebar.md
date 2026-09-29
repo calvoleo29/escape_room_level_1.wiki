@@ -1,1 +1,4 @@
 # Escape Room
+
+## 🏠 Home.
+- [[Home]]
