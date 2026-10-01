@@ -16,7 +16,15 @@ Here we are, the members of Group Escape Room LVL5 , from the ADSO3231252 techno
 |4|Yhoan Stiven Sanchez Loaiza|jhoanstevem2@gmail.com|+57 |Frontend|@Stiven5-ctrl|
 |5|Juan Sebastian Sanchez|sebastian230j@gmail.com|+57 310 7240216|Frontend|@Sebas923|
 
+### Diagrams
+* [Context Diagram](Context-diagram)
+<img width="672" height="769" alt="contexto-nivel1-scaperoom" src="https://github.com/user-attachments/assets/939e0944-e9e3-453c-85ad-f4c0d39e7fdf" />
 
+* [Sequence Diagram](Sequence-diagram)
+<img width="1381" height="2059" alt="secuencia-nivel1-simplificada" src="https://github.com/user-attachments/assets/8b35475a-4193-44b5-9f2a-47fb17e099a3" />
+
+* [Architecture Diagram](Architecture-diagram)
+<img width="1866" height="871" alt="Diagrama de arquitectura" src="https://github.com/user-attachments/assets/cccbe92e-80ab-4d5e-a51d-02111b2c5c9c" />
 
 <img width="2824" height="1000" alt="image" src="https://github.com/user-attachments/assets/c969e304-a552-4481-bb38-9f72ec57ea2d" />
 <img width="3824" height="1694" alt="image" src="https://github.com/user-attachments/assets/6015edea-a4b0-4e9e-9b40-0f54accfbf5f" />
